@@ -1,4 +1,4 @@
-> This is work in progress and only related to Version 2.0.0
+> This is work in progress and only related to Version 2.0
 
 # 1. PCB
 First of all you need the PCB. The easiest way to get one is via [PCBWay](https://www.pcbway.com/). But you can actually chose any PCB manufacturer.
