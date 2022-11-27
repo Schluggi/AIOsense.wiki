@@ -70,6 +70,7 @@ Your board in full with sensors and you need more I²C pins? You can use the ext
 
 ### SPI
 > **Note**: Please read [this note](https://github.com/Schluggi/AIOsense/wiki/How-to-start-%3F#microphone-does-not-work-for-now)!
+
 SPI is not used by the board so you can use it via the external IO pins (MISO, MOSI, SCK, CS):
 <br><img src="https://user-images.githubusercontent.com/43608073/204156918-0419a4d7-51b6-4bff-9647-ca53c6636d9e.png" width="200" />
 
