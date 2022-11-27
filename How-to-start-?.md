@@ -49,12 +49,30 @@ Socket: [Mouser](https://www.mouser.de/ProductDetail/Mill-Max/917-43-103-41-0050
 (WIP)
 
 ### Microphone (does not work for now)
+> **Attention**: The mic uses some SPI pins. If you want to use the mic you **can not** use any generic device connected to the these IO-header pins: CS, SCK, MISO as well as any SPI based sensor at all.
+
 We designed the board while having the future in mind. So the idea to have an microphone in each room for a voice assistant would be awesome. Unfortunately ESPHome does not support this yet ([ESPHome feature request](https://github.com/esphome/feature-requests/issues/1254)). This in mind we can't test this at all but Open Home (the company behind ESPHome and Home Assisant) just [release there plans](https://www.youtube.com/watch?v=D936T1Ze8-4) for 2023 and mention that there is hope this will be implemented in the upcoming year.
 
 The board is designed to work only with INMP441-modules which are known for high quality digital audio.
 - [Amazon DE³](https://amzn.to/3u2kRY3)
 - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127114658&SearchText=inmp441&spm=a2g0o.tm800107193.1000002.0&dida=y)
 
+### More?
+#### I²C
+We designed the Board with two generic I²C sockets. So feel free to you it for any other I²C based sensor. Just make sure the pinout is correct. Please let us know, what works and what does not.
+
+Your board in full with sensors and you need more I²C pins? You can use the external IO pins (SDA & SCL).
+![image](https://user-images.githubusercontent.com/43608073/204156918-0419a4d7-51b6-4bff-9647-ca53c6636d9e.png)
+
+
+#### SPI
+> **Attention**: Please read [this](### Microphone (does not work for now))!
+SPI is not used by the board so you can use it via the external IO pins (MISO, MOSI, SCK, CS):
+![image](https://user-images.githubusercontent.com/43608073/204156918-0419a4d7-51b6-4bff-9647-ca53c6636d9e.png)
+
+
+#### Serial
+Unfortunately there is only one serial connection possible which is used for the mmWave sensor. You can use these pins for serial if you don't want to use a mmWave sensor.
 
 
 > ³ Affiliate link
