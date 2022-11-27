@@ -1,4 +1,4 @@
-> This is Work in progress and only related to V2
+> This is work in progress and only related to Version 2.0.0
 
 # 1. PCB
 First of all you need the PCB. The easiest way to get one is via [PCBWay](https://www.pcbway.com/). But you can actually chose any PCB manufacturer.
@@ -43,7 +43,10 @@ Socket: [Mouser](https://www.mouser.de/ProductDetail/Mill-Max/917-43-103-41-0050
 (WIP)
 
 ## Illuminance / Light Sensor
-(WIP)
+You want to turn the light on by motion but only when its necessary? So you want to know, how bright it is? We recommend the really cheap BH1750 module. 
+
+- [Amazon DE³](https://amzn.to/3FVbLmP)
+- [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127121631&SearchText=BH1750&spm=a2g0o.productlist.1000002.0&dida=y)
 
 ## Temperature, Humidity, Pressure & Air Quality
 (WIP)
