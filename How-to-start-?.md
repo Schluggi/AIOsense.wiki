@@ -13,9 +13,7 @@ Please notice that not all of them have the same capabilities. We tried to make 
 We recommend [PCBWay](https://www.pcbway.com/) because its the most straight forward experience. Just click on [this link](#) and take your order.
 For all other manufacturer please upload the zip file which you can find at the [release](https://github.com/Schluggi/AIOsense/releases/latest) page.
 
-# 2. Modules
-
-## CPU
+# 2. CPU & Modules
 Our goal was to make an really simple PCB design. That's why you need only an ESP8266/ESP32 mini to start with. 
 We recommend the [WEMOS C3 mini](https://de.aliexpress.com/item/1005004740051202.html) ([Datasheet](https://www.wemos.cc/en/latest/c3/c3_mini.html)). It is one of the newer ESP32-Models and has Wifi, bluetooth, a RGB LED and Type-C USB.
 
@@ -40,6 +38,22 @@ Sensor:
 - [RS-Online](https://de.rs-online.com/web/p/naherungssensoren-ics/1357081)
 
 Socket: [Mouser](https://www.mouser.de/ProductDetail/Mill-Max/917-43-103-41-005000?qs=teNCaa%2FZ3auQVxVMs%2F5ihg%3D%3D)
+
+### mmWave / Radar Sensor
+(WIP)
+
+### Illuminance / Light Sensor
+(WIP)
+
+### Temperature, Humidity, Pressure & Air Quality
+(WIP)
+
+### Microphone (does not work for now)
+We designed the board while having the future in mind. So the idea to have an microphone in each room for a voice assistant would be awesome. Unfortunately ESPHome does not support this yet ([ESPHome feature request](https://github.com/esphome/feature-requests/issues/1254)). This in mind we can't test this at all but Open Home (the company behind ESPHome and Home Assisant) just [release there plans](https://www.youtube.com/watch?v=D936T1Ze8-4) for 2023 and mention that there is hope this will be implemented in the upcoming year.
+
+The board is designed to work only with INMP441-modules which are known for high quality digital audio.
+- [Amazon DE³](https://amzn.to/3u2kRY3)
+- [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127114658&SearchText=inmp441&spm=a2g0o.tm800107193.1000002.0&dida=y)
 
 
 
