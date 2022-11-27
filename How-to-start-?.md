@@ -60,7 +60,29 @@ You want to turn the light on by motion but only when its necessary? So you want
 - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127121631&SearchText=BH1750&spm=a2g0o.productlist.1000002.0&dida=y)
 
 ## Temperature, Humidity, Pressure & Air Quality
-(WIP)
+For these measurements we recommend the industrial sensors BME680 or the BME280 (cheaper but without air quality).
+
+Please mention you can either use the BME280 **or** the BME680 out of the box (there have the same I²C address).
+
+If you are able to soldering SMD components you can soldering them directly on the PCB. Please notice that you will need and solder these three more components: 2x 4K7 resistor (THT), 1x 100nF capacitor (also SMD). Also important to know: It's not recommend to soldering the BME680 with hotair because this can damage the air quality sensor. Use a hotplate instead.
+
+Related to [#7](https://github.com/Schluggi/AIOsense/issues/7) sometimes SMD soldering can be inaccessible or difficult. You can use a small BME-Module on one of the generic I²S sockets instead. 
+
+BME280 (Temperature, Humidity, Pressure)
+- Module
+  - [Amazon DE³](https://amzn.to/3XPo7DV)
+  - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127130157&SearchText=BME280+&spm=a2g0o.home.1000002.0&dida=y)
+- SMD
+  - [Mouser](https://www.mouser.de/ProductDetail/Bosch-Sensortec/BME280?qs=2OnyuXx6vpj2fK9HX7qb3g%3D%3D)
+  - [Digi-Key](https://www.digikey.de/de/products/detail/bosch-sensortec/BME280/6136306)
+
+BME680 (Temperature, Humidity, Pressure & Air Quality)
+- Module
+  - [Amazon DE³](https://amzn.to/3VrcK2E)
+  - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127130036&SearchText=BME680+&spm=a2g0o.home.1000002.0&dida=y)
+- SMD
+   - [Mouser](https://www.mouser.de/ProductDetail/Bosch-Sensortec/BME680?qs=v271MhAjFHjo0yA%2FC4OnDQ%3D%3D)
+   - [Digi-Key](https://www.digikey.de/de/products/detail/bosch-sensortec/BME680/7401317)
 
 ## Microphone (does not work for now)
 > **Note**: The mic uses some SPI pins. If you want to use the mic you **can not** use any generic device connected to the these IO-header pins: CS, SCK, MISO as well as any SPI based sensor at all.
