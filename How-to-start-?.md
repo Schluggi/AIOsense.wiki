@@ -17,8 +17,31 @@ For all other manufacturer please upload the zip file which you can find at the 
 
 ## CPU
 Our goal was to make an really simple PCB design. That's why you need only an ESP8266/ESP32 mini to start with. 
-We recommend the [WEMOS C3 mini](https://de.aliexpress.com/item/1005004740051202.html) ([Datasheet](https://www.wemos.cc/en/latest/c3/c3_mini.html)). It is one of the newer ESP32-Models and has Wifi, Bluetooth, a RGB LED and Type-C USB.
+We recommend the [WEMOS C3 mini](https://de.aliexpress.com/item/1005004740051202.html) ([Datasheet](https://www.wemos.cc/en/latest/c3/c3_mini.html)). It is one of the newer ESP32-Models and has Wifi, bluetooth, a RGB LED and Type-C USB.
 
-If you want to safe some money you 
+If you want to safe some bucks you can also use the [WEMOS D1 mini](https://de.aliexpress.com/item/32529101036.html) ([Datasheet](https://www.wemos.cc/en/latest/c3/c3_mini.html)). It has no bluetooth and has a non RGB-LED, but handles the job as well as the WEMOS C3 mini.
 
+You can also find these CPUs in different flavors on Amazon. Please always check the pinout. It has to match. Otherwise the board will not work. 
+- [ESP8266 D1 mini on Amazon DE³](https://amzn.to/3FWUFoO) (no Type-C USB)
+- [ESP32 D1 mini on Amazon DE³](https://amzn.to/3UfjWid) (no Type-C USB)
+
+
+## Sensor Modules
+Everything is completely modular and swapable. You can decide yourself which sensor you need and want to have.
+
+### Motion Sensor (PIR)
+You want a classic motion sensor? No problem. We would recommend an industrial standard EKMC1603111 ([Datasheet](https://www3.panasonic.biz/ac/ae/search_num/index.jsp?c=detail&part_no=EKMC1603111)). Every other 3V PIR sensor with an TO-5 3-pin socket should work as well (untested).
+Please notice that you will need an TO-5 3-pin socket as well (in any case)!
+
+Sensor:
+- [Mouser](https://www.mouser.de/ProductDetail/Panasonic-Industrial-Devices/EKMC1603111?qs=7jYh1P364wm%252bee2n5xwlWg%3D%3D)
+- [Farnell](https://de.farnell.com/en-DE/panasonic-electric-works/ekmc1603111/sensor-motion-12m-white/dp/2095731?st=ekmc1603111)
+- [Digi-Key](https://www.digikey.de/de/products/detail/panasonic-electric-works/EKMC1603111/2601880)
+- [RS-Online](https://de.rs-online.com/web/p/naherungssensoren-ics/1357081)
+
+Socket: [Mouser](https://www.mouser.de/ProductDetail/Mill-Max/917-43-103-41-005000?qs=teNCaa%2FZ3auQVxVMs%2F5ihg%3D%3D)
+
+
+
+> ³ Affiliate link
 
