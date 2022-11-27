@@ -13,7 +13,7 @@ Please notice that not all of them have the same capabilities. We tried to make 
 We recommend [PCBWay](https://www.pcbway.com/) because its the most straight forward experience. Just click on [this link](#) and take your order.
 For all other manufacturer please upload the zip file which you can find at the [release](https://github.com/Schluggi/AIOsense/releases/latest) page.
 
-# 2. CPU & Modules
+# 2. CPU
 Our goal was to make an really simple PCB design. That's why you need only an ESP8266/ESP32 mini to start with. 
 We recommend the [WEMOS C3 mini](https://de.aliexpress.com/item/1005004740051202.html) ([Datasheet](https://www.wemos.cc/en/latest/c3/c3_mini.html)). It is one of the newer ESP32-Models and has Wifi, bluetooth, a RGB LED and Type-C USB.
 
@@ -24,10 +24,10 @@ You can also find these CPUs in different flavors on Amazon. Please always check
 - [ESP32 D1 mini on Amazon DE³](https://amzn.to/3UfjWid) (no Type-C USB)
 
 
-## Sensor Modules
+# 3. Sensor Modules
 Everything is completely modular and swapable. You can decide yourself which sensor you need and want to have.
 
-### Motion Sensor (PIR)
+## Motion Sensor (PIR)
 You want a classic motion sensor? No problem. We would recommend an industrial standard EKMC1603111 ([Datasheet](https://www3.panasonic.biz/ac/ae/search_num/index.jsp?c=detail&part_no=EKMC1603111)). Every other 3V PIR sensor with an TO-5 3-pin socket should work as well (untested).
 Please notice that you will need an TO-5 3-pin socket as well (in any case)!
 
@@ -39,17 +39,17 @@ Sensor:
 
 Socket: [Mouser](https://www.mouser.de/ProductDetail/Mill-Max/917-43-103-41-005000?qs=teNCaa%2FZ3auQVxVMs%2F5ihg%3D%3D)
 
-### mmWave / Radar Sensor
+## mmWave / Radar Sensor
 (WIP)
 
-### Illuminance / Light Sensor
+## Illuminance / Light Sensor
 (WIP)
 
-### Temperature, Humidity, Pressure & Air Quality
+## Temperature, Humidity, Pressure & Air Quality
 (WIP)
 
-### Microphone (does not work for now)
-> **Attention**: The mic uses some SPI pins. If you want to use the mic you **can not** use any generic device connected to the these IO-header pins: CS, SCK, MISO as well as any SPI based sensor at all.
+## Microphone (does not work for now)
+> **Note**: The mic uses some SPI pins. If you want to use the mic you **can not** use any generic device connected to the these IO-header pins: CS, SCK, MISO as well as any SPI based sensor at all.
 
 We designed the board while having the future in mind. So the idea to have an microphone in each room for a voice assistant would be awesome. Unfortunately ESPHome does not support this yet ([ESPHome feature request](https://github.com/esphome/feature-requests/issues/1254)). This in mind we can't test this at all but Open Home (the company behind ESPHome and Home Assisant) just [release there plans](https://www.youtube.com/watch?v=D936T1Ze8-4) for 2023 and mention that there is hope this will be implemented in the upcoming year.
 
@@ -57,21 +57,21 @@ The board is designed to work only with INMP441-modules which are known for high
 - [Amazon DE³](https://amzn.to/3u2kRY3)
 - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127114658&SearchText=inmp441&spm=a2g0o.tm800107193.1000002.0&dida=y)
 
-### More?
-#### I²C
+## More?
+### I²C
 We designed the Board with two generic I²C sockets. So feel free to you it for any other I²C based sensor. Just make sure the pinout is correct. Please let us know, what works and what does not.
 
 Your board in full with sensors and you need more I²C pins? You can use the external IO pins (SDA & SCL).
 <br><img src="https://user-images.githubusercontent.com/43608073/204156918-0419a4d7-51b6-4bff-9647-ca53c6636d9e.png" width="200" />
 
 
-#### SPI
-> **Attention**: Please read [this](### Microphone (does not work for now))!
+### SPI
+> **Note**: Please read [this note](https://github.com/Schluggi/AIOsense/wiki/How-to-start-%3F#microphone-does-not-work-for-now)!
 SPI is not used by the board so you can use it via the external IO pins (MISO, MOSI, SCK, CS):
 <br><img src="https://user-images.githubusercontent.com/43608073/204156918-0419a4d7-51b6-4bff-9647-ca53c6636d9e.png" width="200" />
 
 
-#### Serial
+### Serial
 Unfortunately there is only one serial connection possible which is used for the mmWave sensor. You can use these pins for serial if you don't want to use a mmWave sensor.
 
 
