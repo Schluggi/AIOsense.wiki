@@ -32,6 +32,7 @@ You want a classic motion sensor? No problem. We would recommend an industrial s
 Please notice that you will need an TO-5 3-pin socket as well (in any case)!
 
 Sensor:
+- [Voelkner](https://www.voelkner.de/products/994091/Panasonic-PIR-Bewegungssensor-EKMC1603111-3-6V-1St..html)
 - [Mouser](https://www.mouser.de/ProductDetail/Panasonic-Industrial-Devices/EKMC1603111?qs=7jYh1P364wm%252bee2n5xwlWg%3D%3D)
 - [Farnell](https://de.farnell.com/en-DE/panasonic-electric-works/ekmc1603111/sensor-motion-12m-white/dp/2095731?st=ekmc1603111)
 - [Digi-Key](https://www.digikey.de/de/products/detail/panasonic-electric-works/EKMC1603111/2601880)
@@ -60,7 +61,7 @@ You want to turn the light on by motion but only when it's necessary? So you wan
 - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127121631&SearchText=BH1750&spm=a2g0o.productlist.1000002.0&dida=y)
 
 ## Temperature, Humidity, Pressure & Air Quality
-For these measurements we recommend the industrial sensors BME680 or the BME280 (cheaper but without air quality).
+For these measurements we recommend the industrial sensors BME680/BME688 or the BME280 (cheaper but without air quality).
 
 Please notice that you can either use the BME280 **or** the BME680 out of the box (there have the same I²C address).
 
@@ -73,6 +74,7 @@ BME280 (Temperature, Humidity, Pressure)
   - [Amazon DE³](https://amzn.to/3XPo7DV)
   - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127130157&SearchText=BME280+&spm=a2g0o.home.1000002.0&dida=y)
 - SMD
+  - [Reichelt](https://www.reichelt.de/kombo-sensor-luftdruck-luftfeuchtigkeit-temp--bme-280-p159825.html)
   - [Mouser](https://www.mouser.de/ProductDetail/Bosch-Sensortec/BME280?qs=2OnyuXx6vpj2fK9HX7qb3g%3D%3D)
   - [Digi-Key](https://www.digikey.de/de/products/detail/bosch-sensortec/BME280/6136306)
 
@@ -81,6 +83,7 @@ BME680 (Temperature, Humidity, Pressure & Air Quality)
   - [Amazon DE³](https://amzn.to/3VrcK2E)
   - [AliExpress](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20221127130036&SearchText=BME680+&spm=a2g0o.home.1000002.0&dida=y)
 - SMD
+   - [Reichelt](https://www.reichelt.de/kombo-sensor-luftdruck-luftfeuchtigkeit-temp-gas-bme-680-p159835.html)
    - [Mouser](https://www.mouser.de/ProductDetail/Bosch-Sensortec/BME680?qs=v271MhAjFHjo0yA%2FC4OnDQ%3D%3D)
    - [Digi-Key](https://www.digikey.de/de/products/detail/bosch-sensortec/BME680/7401317)
 
