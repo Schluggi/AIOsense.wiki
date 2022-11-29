@@ -115,5 +115,7 @@ SPI is not used by the board so you can use it via the external IO pins (MISO, M
 Unfortunately there is only one serial connection possible which is used for the mmWave sensor. You can use these pins for serial if you don't want to use a mmWave sensor.
 
 
-> ³ Affiliate link
+***
+
+³ Affiliate link
 
