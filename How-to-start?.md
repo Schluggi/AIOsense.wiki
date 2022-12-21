@@ -15,14 +15,23 @@ For all other manufacturer please upload the zip file which you can find at the 
 
 # 2. CPU
 Our goal was to make a really simple PCB design. That's why you need only an ESP8266/ESP32 mini to start with. 
-We recommend the [WEMOS C3 mini](https://de.aliexpress.com/item/1005004740051202.html) ([Datasheet](https://www.wemos.cc/en/latest/c3/c3_mini.html)). It is one of the newer ESP32-Models and has WiFi, Bluetooth, an RGB LED and Type-C USB.
+If you want to use the Bluetooth capability of the ESP32 for things like [bluetooth_proxy](https://esphome.io/components/bluetooth_proxy.html), you have to choose a board with an plain ESP32 chip (limitations of ESPHome).
 
-If you want to safe some bucks you can also use the [WEMOS D1 mini](https://de.aliexpress.com/item/32529101036.html) ([Datasheet](https://www.wemos.cc/en/latest/c3/c3_mini.html)). It has no Bluetooth and has a non RGB-LED, but does the job as well as the WEMOS C3 mini.
+If you want to safe some bucks you can also use the [WEMOS D1 mini](https://de.aliexpress.com/item/32529101036.html). It has no Bluetooth and has a non RGB-LED, but does the job as well as the ESP32.
 
 You can also find these CPUs in different flavors on Amazon. Please always check the pinout, as it has to match. Otherwise the board will not work. 
-- [ESP8266 D1 mini on Amazon DE³](https://amzn.to/3FWUFoO) (no Type-C USB)
-- [ESP32 D1 mini on Amazon DE³](https://amzn.to/3UfjWid) (no Type-C USB)
 
+Tested ESP8266 boards:
+- [WEMOS D1 mini on AliExpress](https://de.aliexpress.com/item/32529101036.html) (Type-C USB)
+- [AZDelivery D1 mini on Amazon DE³](https://amzn.to/3FWUFoO) (micro USB)
+
+Tested ESP32 boards:
+- [AZDelivery D1 mini on Amazon DE³](https://amzn.to/3UfjWid) (micro USB)
+- [WEMOS C3 mini on AliExpress](https://de.aliexpress.com/item/1005004740051202.html) (Type-C USB, RGB LED, Bluetooth will not work with ESPHome)
+- [WEMOS S2 mini on AliExpress](https://de.aliexpress.com/item/1005003145192016.html) (Type-C USB, Bluetooth will not work with ESPHome)
+
+Comparison of the different ESP flavors: https://gist.github.com/sekcompsci/2bf39e715d5fe47579fa184fa819f421<br>
+Datasheets of all the WEMOS-Boards: https://www.wemos.cc/en/latest/
 
 # 3. Sensor Modules
 Everything is completely modular and swappable. You can decide yourself which sensor you need and want to have.
