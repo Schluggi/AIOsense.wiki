@@ -2,12 +2,12 @@
 
 # 1. PCB
 First of all you need the PCB. We recommend PCBWay because its the most straight forward experience. Just click on the link and take your order (you can also use [this link³](https://pcbway.com/g/DFb536) for register to get 5$ off on your first order). But you can actually choose any PCB manufacturer.
-Please notice that not all of them have the same capabilities. We tried to make our PCB as generic as possible, it should work for most of them but try this at your own risk. Below you can find a list of tested manufacturer. If you test another, please feel free to edit this list.
+Please notice that not all of them have the same capabilities. We tried to make our PCB as generic as possible, it should work for most of them but try this at your own risk. Below you can find a list of tested manufacturer.
 
 - [PCBWay³](https://www.pcbway.com/project/shareproject/AIOsense_All_In_One_Sensor_132c1507.html) 
 - [Aisler³](https://aisler.net/p/TWDRHBSM) 
 
-For all other manufacturer (linke [JLCPCB](https://jlcpcb.com/)) please upload the zip file which you can find at the [release](https://github.com/Schluggi/AIOsense/releases/latest) page.
+For all other manufacturer (like [JLCPCB](https://jlcpcb.com/)) please upload the zip file which you can find at the [release](https://github.com/Schluggi/AIOsense/releases/latest) page.
 
 # 2. CPU
 Our goal was to make a really simple PCB design. That's why you need only an ESP8266/ESP32 mini to start with. 
