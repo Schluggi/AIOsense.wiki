@@ -5,7 +5,7 @@ First of all you need the PCB. We recommend PCBWay because its the most straight
 Please notice that not all of them have the same capabilities. We tried to make our PCB as generic as possible, it should work for most of them but try this at your own risk. Below you can find a list of tested manufacturer.
 
 - [PCBWay³](https://www.pcbway.com/project/shareproject/AIOsense_All_In_One_Sensor_132c1507.html) 
-- [Aisler³](https://aisler.net/p/TWDRHBSM) 
+- [Aisler](https://aisler.net/p/TWDRHBSM) 
 
 For all other manufacturer (like [JLCPCB](https://jlcpcb.com/)) please upload the zip file which you can find at the [release](https://github.com/Schluggi/AIOsense/releases/latest) page.
 
