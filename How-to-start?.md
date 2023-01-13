@@ -10,24 +10,10 @@ Please notice that not all of them have the same capabilities. We tried to make 
 For all other manufacturer (like [JLCPCB](https://jlcpcb.com/)) please upload the zip file which you can find at the [release](https://github.com/Schluggi/AIOsense/releases/latest) page.
 
 # 2. CPU
-Our goal was to make a really simple PCB design. That's why you need only an ESP8266/ESP32 mini to start with. 
-If you want to use the Bluetooth capability of the ESP32 for things like [bluetooth_proxy](https://esphome.io/components/bluetooth_proxy.html), you have to choose a board with an plain ESP32 chip (limitations of ESPHome).
+Our goal was to make a really simple PCB design. That's why you need only an ESP32 D1 mini to start with. 
 
-If you want to safe some bucks you can also use the [WEMOS D1 mini](https://de.aliexpress.com/item/32529101036.html). It has no Bluetooth and has a non RGB-LED, but does the job as well as the ESP32.
-
-You can also find these CPUs in different flavors on Amazon. Please always check the pinout, as it has to match. Otherwise the board will not work. 
-
-Tested ESP8266 boards:
-- [WEMOS D1 mini on AliExpress](https://de.aliexpress.com/item/32529101036.html) (Type-C USB)
-- [AZDelivery D1 mini on Amazon DE³](https://amzn.to/3FWUFoO) (micro USB)
-
-Tested ESP32 boards:
-- [AZDelivery D1 mini on Amazon DE³](https://amzn.to/3UfjWid) (micro USB)
-- [WEMOS C3 mini on AliExpress](https://de.aliexpress.com/item/1005004740051202.html) (Type-C USB, RGB LED, Bluetooth will not work with ESPHome)
-- [WEMOS S2 mini on AliExpress](https://de.aliexpress.com/item/1005003145192016.html) (Type-C USB, Bluetooth will not work with ESPHome)
-
-Comparison of the different ESP flavors: https://gist.github.com/sekcompsci/2bf39e715d5fe47579fa184fa819f421<br>
-Datasheets of all the WEMOS-Boards: https://www.wemos.cc/en/latest/
+- [AZDelivery D1 mini on Amazon DE³](https://amzn.to/3UfjWid)
+- [D1 mini on AliExpress](https://de.aliexpress.com/item/32858054775.html)
 
 # 3. Sensor Modules
 Everything is completely modular and swappable. You can decide yourself which sensor you need and want to have.
