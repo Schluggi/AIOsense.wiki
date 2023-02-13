@@ -10,10 +10,23 @@ Please notice that not all of them have the same capabilities. We tried to make 
 For all other manufacturer (like [JLCPCB](https://jlcpcb.com/)) please upload the zip file which you can find at the [release](https://github.com/Schluggi/AIOsense/releases/latest) page.
 
 # 2. CPU
-Our goal was to make a really simple PCB design. That's why you need only an ESP32 D1 mini to start with. 
+You can use any ESP32 mini or ESP8266 mini with the correct pinout but we highly recommend the ESP32-C3.
 
-- [AZDelivery D1 mini on Amazon DE³](https://amzn.to/3UfjWid)
-- [D1 mini on AliExpress](https://de.aliexpress.com/item/32858054775.html)
+|                 | ESP32-C3 (recommended)                                                                  | ESP32                                                                                                | ESP32-S2                                                                                | ESP8266                                                                                              |
+|-----------------|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| USB-Type        | Type-C                                                                                  | micro-USB                                                                                            | Type-C                                                                                  | micro-USB or Type-C                                                                                  |
+| Bluetooth       | &check;                                                                                 | &check;                                                                                              | &check;                                                                                 | &cross;                                                                                              |
+| Bluetooth LE    | &check;                                                                                 | &check;                                                                                              | ?                                                                                       | &cross;                                                                                              |
+| Case            | &check;                                                                                 | &cross;(not yet)                                                                                     | &check;                                                                                 | &check;                                                                                              |
+| external power¹ | &check;                                                                                 | &check;                                                                                              | &check;                                                                                 | &cross;                                                                                              |
+| LED             | WS2812B RGB                                                                             | White                                                                                                | White                                                                                   | White                                                                                                |
+| fits perfectly  | &check;                                                                                 | [stands over](https://github.com/Schluggi/AIOsense/issues/15#issuecomment-1399424459)                | &check;                                                                                 | &check;¹                                                                                             |
+| Where to buy?   | [AliExpress](https://de.aliexpress.com/item/1005004740051202.html?gatewayAdapt=glo2deu) | [Amazon DE³](https://amzn.to/3UfjWid), [AliExpress](https://de.aliexpress.com/item/32858054775.html) | [AliExpress](https://de.aliexpress.com/item/1005003145192016.html?gatewayAdapt=glo2deu) | [Amazon DE³](https://amzn.to/3FWUFoO), [AliExpress](https://de.aliexpress.com/item/32529101036.html) |
+
+¹ External power via the terminal connectors are not possible if the USB-connector is at the bottom (ESP8266).
+
+
+
 
 # 3. Sensor Modules
 Everything is completely modular and swappable. You can decide yourself which sensor you need and want to have.
