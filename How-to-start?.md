@@ -49,7 +49,8 @@ Never heard before? It's a fancy technology to recognize smallest movements (lik
 
 The board is mainly made for the SEN0395 [datasheet](https://wiki.dfrobot.com/mmWave_Radar_Human_Presence_Detection_SKU_SEN0395). There are two sockets for this sensor. Feel free to choose yourself which one do you prefer. It's just the orientation. There is no difference between these two and you can't use both sockets at the same time.
 
-Shortly before release of V2.0 someone asked to support the much cheaper module HLK-LD2410 [datasheet](https://drive.google.com/drive/folders/1p4dhbEJA3YubyIjIIC7wwVsSo8x29Fq-?spm=a2g0o.detail.1000023.17.6dfa18b2xYoafU). So I added a socket. There is no ESPHome code for this yet, so feel free to contribute your code.
+Shortly before release of V2.0 someone asked to support the much cheaper module HLK-LD2410 [datasheet](https://drive.google.com/drive/folders/1p4dhbEJA3YubyIjIIC7wwVsSo8x29Fq-?spm=a2g0o.detail.1000023.17.6dfa18b2xYoafU). So I added a socket. ~~There is no ESPHome code for this yet, so feel free to contribute your code.~~ This module is also supported in ESPHome now, see [here](https://esphome.io/components/sensor/ld2410.html).
+
 
 SEN0395 (recommended):
 - [Mouser](https://www.mouser.de/ProductDetail/DFRobot/SEN0395?qs=ljCeji4nMDmvEgq75EdCVA%3D%3D)
